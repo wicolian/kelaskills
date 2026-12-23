@@ -14,7 +14,7 @@ decision nobody will make, or a project somebody should stop.
    decides. People carry out a decision they lost if they were heard. Waiting for everyone
    to agree turns the talk into pressure.
 5. **Write down the reasons and a guess at the result.** Later you can see which reasons
-   were any good. A gut call that is never written down never gets better.
+   were any good.
 
 ## Two people disagree
 
@@ -81,13 +81,17 @@ while nobody has to defend anything.
 
 ## Stop or carry on
 
-- **Would you start it today,** knowing what you know? If not, stop. What is already spent
-  is gone either way. The waste is what comes next.
+- **For work still being built: would you start it today,** knowing what you know? If not,
+  stop. What is already spent is gone either way. The waste is what comes next.
+- **For something people already use:** compare what it costs to keep, what it costs to
+  remove, and who depends on it. Cheap to keep and useful to a few is a reason to leave it
+  alone.
 - By the time people talk about stopping, it is usually late. Treat the thought as the
   signal to run this check.
 - Add what these people could do instead. That cost is invisible, so say it.
-- Before a big change of direction, list every idea you have not tried that is not silly.
-  Try those. When the list is empty, decide on the odds and leave pride out of it.
+- Before a big change of direction, list the untried ideas that could really change the
+  result. Give each one a small test and a date. When the dates have passed, decide on the
+  odds and leave pride out of it.
 - If you think it is wrong, say it this week. Either you learn why you are mistaken, or you
   free people from work that should not exist.
 - "We will not know for years" is comfortable. Name something that must happen on the way

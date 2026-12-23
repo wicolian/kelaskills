@@ -49,7 +49,7 @@ kelaskills" and it is the skill that knows how.
 
 | Skill | Use it when |
 |---|---|
-| [**first-principles**](skills/first-principles) | You are about to build something because a rival has it, a customer asked, or somebody senior wants it. Sorts what people did from what everyone assumed, rebuilds the answer from the first pile, and ends on one verdict with a test and a date that can prove it wrong. |
+| [**first-principles**](skills/first-principles) | You are about to build something because a rival has it, a customer asked, or somebody senior wants it. Sorts what people did from what everyone assumed, rebuilds the answer from the first pile, and ends on one verdict with a test and a date that can prove it wrong. Small changes get "just ship it". |
 
 ### Running agents
 
@@ -208,8 +208,9 @@ The em-dash ban is his convention too, and it is a good one.
 `file-pr` and `babysit-pr`. The changes fit our rules: no force push of any kind, a
 stricter merge gate, Codex in visible panes, and a two-member council.
 
-`first-principles` is distilled from public interviews with people who build products.
-The lessons are theirs and the wording is ours. Nothing is quoted.
+`first-principles` is distilled from public interviews and writing by people who build
+products. It comes from other people's failures and not from mine. The lessons are
+theirs, the wording is ours, and nothing is quoted.
 
 ## Licence
 

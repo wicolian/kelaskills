@@ -10,7 +10,8 @@ people do not get it, what to do with an unused feature, or how to use AI in it.
   does not come true.
 - **Write the announcement first.** A person holds three or four things in their head. What
   does not make the announcement does not make the version.
-- **The bigger the ambition, the smaller the start.**
+- **Start with the smallest thing somebody would use,** most of all when the ambition is
+  big.
 - **Copy what is proven, on purpose.** Proven means on this platform, with this audience, in
   this exact flow. Then add one improvement every current user would say yes to, and one new
   idea. The new idea is the part most likely to be wrong, so keep a few more ready.
@@ -71,8 +72,9 @@ Then keep it, finish it, or remove it with a path for the few.
   there. Keep a little that only just works.
 - **After every model upgrade, try it with your scaffolding removed.** What helped the old
   model can hold back the new one.
-- **Write a small test set:** 5 to 20 prompts you care about, and your own view of a good
-  answer. That is enough to compare two models.
+- **Write a small test set first:** 5 to 20 prompts you care about, and your own view of a
+  good answer. It is a first look at two models. Before you choose, add real tasks and the
+  cases where a wrong answer costs the most.
 - **Test what users get,** with the filters, prompts and speed of the real product. A model
   score is a different thing.
 

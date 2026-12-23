@@ -5,21 +5,22 @@ interviews, a test to design, or the reasons people leave.
 
 ## Rank the evidence
 
-Strongest first. Score an idea by the best rung it has reached, whatever the person who
-proposed it feels about it.
+Strongest first. Place an idea by what people did, whatever the person who proposed it
+feels about it. Then ask how many of the customers you serve are at that rung. One buyer at
+rung 2 is a reason to look closer.
 
 1. They paid, renewed, or switched to us for it.
-2. They tried to get it today: asked how to start, built a workaround, paid someone.
+2. They spent on it already: paid somebody, or built and kept up a workaround.
 3. They used a rough or fake version and came back.
 4. They gave up something small: an hour, an introduction, their data.
 5. They said they would.
 6. We think they would.
 7. A rival has it.
 
-The way to say no without a fight is to name the rung. "This is at rung 5. A week of
-doing it by hand gets us to 3. Shall we?"
+The way to say no without a fight is to say how strong the evidence is. "So far people
+have told us they want it. A week of doing it by hand shows us if they come back. Shall we?"
 
-## Four things that must all be true
+## Four things that must be true to win a new buyer
 
 Write them about one named person, in one role. A segment does not want anything.
 
@@ -62,15 +63,15 @@ blocked, a nicer version loses to doing nothing.
 
 ## Read a feature request
 
-A request is an order. You are there to find out where it hurts.
+A request is a lead. Find out where it hurts before you talk about the feature.
 
 1. What happened just before they asked?
 2. What did they do about it?
 3. Who left, or stayed, because of it?
 4. Would it make the product harder for the people who chose it for being simple?
 
-Loud is different from leaving. A weekly complaint from someone who has never tried
-another tool is a lead at rung 5.
+Loud is different from leaving. Someone who complains every week and has never tried
+another tool is still only telling you.
 
 People doing something odd with your product are the opposite case. They are voting with
 their time. Make the odd use easier before you invent a new one.
@@ -105,6 +106,8 @@ import for them, let them keep the old tool for a month.
 ## When this file is the wrong one
 
 - Invisible, low-risk changes. Expert judgment is enough.
+- A small improvement for people who already use the product every week. Watch what they
+  do. They need no crisis to welcome it.
 - Purchases nobody remembers choosing. Watch people instead of asking them.
 - Brand new kinds of product, where people cannot judge until they hold one. See the
   first-version section in [making.md](making.md).

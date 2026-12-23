@@ -97,9 +97,11 @@ the evidence that it does not work.
 
 Work in this order.
 
-1. **Do the ceiling sum.** New customers per month divided by the share who leave each
-   month is the most customers you can ever have. For example, 100 joining and 5% leaving
-   tops out at 2,000. If you are close, more marketing buys little.
+1. **Work out the ceiling.** If the number joining each month and the share leaving each
+   month both stay as they are, customers level off at joining divided by share leaving.
+   100 joining and 5% leaving levels off at 2,000. Close to it? Growth now needs more
+   people joining every month for good, or fewer leaving. Halving the share who leave
+   doubles the ceiling.
 2. **Look at the first weeks.** Most people who leave do it early.
 3. **Find what good customers have and bad ones do not.** A trait that both share explains
    nothing.
