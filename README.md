@@ -45,6 +45,12 @@ kelaskills" and it is the skill that knows how.
 | [**modernize**](skills/modernize) | An old PR: decide MODERNIZE, REWORK or CLOSE before you touch it. Updates by merge commit, never force push. |
 | [**leaving-pr-comments**](skills/leaving-pr-comments) | Every comment an agent posts for you says so, and still reads like you. |
 
+### Deciding what to build
+
+| Skill | Use it when |
+|---|---|
+| [**first-principles**](skills/first-principles) | You are about to build something because a rival has it, a customer asked, or somebody senior wants it. Sorts what people did from what everyone assumed, rebuilds the answer from the first pile, and ends on one verdict with a test and a date that can prove it wrong. |
+
 ### Running agents
 
 | Skill | Use it when |
@@ -201,6 +207,9 @@ The em-dash ban is his convention too, and it is a good one.
 [tstack](https://github.com/t3dotgg/tstack) (MIT), and parts of it are merged into
 `file-pr` and `babysit-pr`. The changes fit our rules: no force push of any kind, a
 stricter merge gate, Codex in visible panes, and a two-member council.
+
+`first-principles` is distilled from public interviews with people who build products.
+The lessons are theirs and the wording is ours. Nothing is quoted.
 
 ## Licence
 

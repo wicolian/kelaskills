@@ -112,6 +112,12 @@ The positive test, and it takes one minute:
 | [file-pr](../file-pr) | "File a PR", "ship this branch", or writing the title and description. |
 | [babysit-pr](../babysit-pr) | The PR is open. Drive it to green without letting review feedback triple its size. |
 
+### Deciding what to build
+
+| Skill | Reach for it when |
+|---|---|
+| [first-principles](../first-principles) | "Should we build this", a strategy or PRD to pressure-test, a request from a customer or a leader, or a project that may need stopping. |
+
 ### Running agents
 
 | Skill | Reach for it when |
