@@ -99,10 +99,10 @@ Work in this order.
 
 1. **Work out the ceiling.** If the number joining each month and the share leaving each
    month both stay as they are, customers level off at joining divided by share leaving.
-   100 joining and 5% leaving levels off at 2,000. If nobody leaves, there is no ceiling
-   and this is not your problem. Close to it? Growth now needs more
-   people joining every month for good, or fewer leaving. Halving the share who leave
-   doubles the ceiling.
+   100 joining and 5% leaving levels off at 2,000. With nobody leaving, you grow by the
+   number who join, so go to step 5. Close to the ceiling? Growth now needs more people
+   joining every month for good, or fewer leaving. Halving the share who leave doubles the
+   ceiling.
 2. **Look at the first weeks.** Most people who leave do it early.
 3. **Find what good customers have and bad ones do not.** A trait that both share explains
    nothing.

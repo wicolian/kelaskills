@@ -41,7 +41,8 @@ below is for decisions that cost weeks, commit you to upkeep, or are hard to tak
    same people would do with the time instead.
 8. **Decide, and set the trip wire.** One recommendation, the cheapest test that
    could change it, and the result that makes you stop, with a date. If the
-   cheapest test cannot cover the hardest part, add the one check that does.
+   cheapest test cannot cover the hardest part, add the one check that does, and build
+   only when both pass.
 
 | Pile | What goes in it | What it is worth |
 |---|---|---|
@@ -85,7 +86,7 @@ it, and names no result that would change its mind.
 
 **Good:**
 
-> **Test first. Two weeks, no code.**
+> **Test first. Four weeks, no code.**
 >
 > - **Seen:** 3 accounts run a script against our API every Monday before 9. One pays a
 >   contractor to keep it working.
@@ -94,13 +95,13 @@ it, and names no result that would change its mind.
 > - **Problem, best guess:** they need the numbers before work starts, and our export
 >   waits *because* a person has to click it. A second reading, that the format is wrong,
 >   does not explain why the scripts run at a fixed time.
-> - **Hardest part:** delivery to places we do not control. Nobody has a plan for a
->   failed send.
+> - **Hardest part:** one format that can replace most of these scripts. Each script
+>   builds its own, and nobody here has looked at what is in them.
 > - **Case against:** the same two people are halfway through the import rebuild.
-> - **Test:** send Monday's export by hand for those 3 accounts, and make one send fail on
->   purpose. On 14 March: if at least 2 have dropped their own script, and the failed send
->   was noticed and recovered, build the weekly version. If not, close the request and tell
->   all 14 why.
+> - **Test:** ask the 3 accounts what their file holds and settle on one format. Send each
+>   account its own numbers in that format, by hand, every Monday before 9. On 14 March: if
+>   at least 2 of the 3 have dropped their script for it, build the weekly version. If not,
+>   close the request and tell all 14 why.
 > - **Owner:** not written down anywhere I can read. Who decides this quarter's plan?
 
 The counts in the example are made up. In a real answer every count has a source, and
