@@ -40,8 +40,8 @@ below is for decisions that cost weeks, commit you to upkeep, or are hard to tak
 7. **Argue the other side.** Write the best case for not doing it, including what the
    same people would do with the time instead.
 8. **Decide, and set the trip wire.** One recommendation, the cheapest test that
-   could change it, and the result that makes you stop, with a date. The test must
-   cover the hardest part.
+   could change it, and the result that makes you stop, with a date. If the
+   cheapest test cannot cover the hardest part, add the one check that does.
 
 | Pile | What goes in it | What it is worth |
 |---|---|---|
@@ -52,7 +52,7 @@ below is for decisions that cost weeks, commit you to upkeep, or are hard to tak
 
 An empty Seen pile is a finding. Say so in the line under the verdict.
 
-Read the file that fits the decision. Two at most.
+Read the file that fits the decision. If it spans two rows, read both. Two is the limit.
 
 | The decision is about | Read |
 |---|---|
@@ -66,8 +66,11 @@ Read the file that fits the decision. Two at most.
 One screen. Verdict first, then why, then what would change your mind. Write it in the
 asker's words. The step names, rung numbers and check numbers in these files are for you.
 
-Asked to review a document (a PRD, a strategy)? The verdict is **ready** or **fix this
-first**, followed by the first check it fails, then the rest in one line each.
+Asked to review a document? The verdict is **ready** or **fix this first**, followed by the
+first check it fails, then the rest in one line each. For a strategy, use the checklist in
+[references/strategy.md](references/strategy.md). For a PRD, check in this order: does
+anybody want it ([references/demand.md](references/demand.md)), is the scope right
+([references/making.md](references/making.md)), is there a way through the hardest part.
 
 **Input:** "Two rivals have scheduled exports and customers keep asking. Should we
 build it this quarter?"
@@ -94,10 +97,10 @@ it, and names no result that would change its mind.
 > - **Hardest part:** delivery to places we do not control. Nobody has a plan for a
 >   failed send.
 > - **Case against:** the same two people are halfway through the import rebuild.
-> - **Test:** send Monday's export by hand for those 3 accounts, and log every send that
->   does not arrive. On 14 March: if at least 2 have dropped their own script, and we know
->   how to recover a missed send, build the weekly version. If not, close the request and
->   tell all 14 why.
+> - **Test:** send Monday's export by hand for those 3 accounts, and make one send fail on
+>   purpose. On 14 March: if at least 2 have dropped their own script, and the failed send
+>   was noticed and recovered, build the weekly version. If not, close the request and tell
+>   all 14 why.
 > - **Owner:** not written down anywhere I can read. Who decides this quarter's plan?
 
 The counts in the example are made up. In a real answer every count has a source, and
@@ -120,8 +123,8 @@ why before you use it. These are the pairs that come up most.
 
 ## How it stops
 
-- The verdict is one of: build, test first, do something else, stop, or just ship it. For
-  a document it is ready, or fix this first.
+- The verdict is one of: build, test first, keep it as it is, do something else, stop, or
+  just ship it. For a document it is ready, or fix this first.
 - Apart from "just ship it", it names the owner and the date to look again. If something is
   unknown, say so, and ask the one question that could change the verdict.
 - It ends there. Writing the PRD, the plan or the code is a separate request.

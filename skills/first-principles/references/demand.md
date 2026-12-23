@@ -20,11 +20,13 @@ rung 2 is a reason to look closer.
 The way to say no without a fight is to say how strong the evidence is. "So far people
 have told us they want it. A week of doing it by hand shows us if they come back. Shall we?"
 
-## Four things that must be true to win a new buyer
+## Four things to look for in a new buyer
 
-Write them about one named person, in one role. A segment does not want anything.
+Write them about one named person, in one role. A segment does not want anything. When a
+promising conversation goes nowhere, one of these is usually missing. Somebody who pays
+without all four has still paid, and that counts for more than this table.
 
-| Must be true | If it is missing |
+| Look for | If it is missing |
 |---|---|
 | They are already trying to get something done. | They are being polite. |
 | It cannot wait. | "Maybe next quarter", every quarter. |
@@ -70,8 +72,8 @@ A request is a lead. Find out where it hurts before you talk about the feature.
 3. Who left, or stayed, because of it?
 4. Would it make the product harder for the people who chose it for being simple?
 
-Loud is different from leaving. Someone who complains every week and has never tried
-another tool is still only telling you.
+Loud is different from leaving. A complaint every week is still only something they said. A
+workaround they keep up, inside your product or outside it, is something they did.
 
 People doing something odd with your product are the opposite case. They are voting with
 their time. Make the odd use easier before you invent a new one.
